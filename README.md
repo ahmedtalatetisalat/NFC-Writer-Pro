@@ -1,0 +1,2 @@
+# NFC Writer Pro
+Native Android source project. Open in Android Studio with JDK 17 and Android SDK 35, sync Gradle, then Build > Build APK(s). No server or internet permission. Requires NFC-enabled Android and compatible writable NDEF tags. Write replaces existing records; erase writes an empty NDEF record. Read-back verification is performed for already formatted tags; newly formatted tags require a second scan. No permanent locking. Hardware and APK build not tested in this environment.
